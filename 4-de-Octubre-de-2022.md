@@ -1,0 +1,2 @@
+Hoy en la clase práctica de Mecatrónica, hemos aprendido algo muy útil para los artistas frustrados como yo: calcar una imagen y conseguir una imagen vectorial de la original con unos resultados muy buenos. Para comprobar los resultados, revisar el fichero calco_charizard.svg.
+Actualmente, estamos planteando distintas opciones para aplicar estos conocimientos en nuestro proyecto
