@@ -1,0 +1,1 @@
+En esta clase aprendimos las bases para poder crear nuestras piezas a partir de croquis. Fue mucho más técnica, ya que adquirimos los conocimientos para acotar piezas, a partir de las cuales podremos hacer impresiones 3D para avanzar con nuestro proyecto.
